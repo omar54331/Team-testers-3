@@ -1,6 +1,0 @@
-Base\ExtentReportListener.class
-Tests\HTMLReportListener.class
-Base\AdminBaseTest.class
-Base\MemberBaseTest.class
-Tests\MemberE2ETest.class
-Tests\AdminE2ETest.class
